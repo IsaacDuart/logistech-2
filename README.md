@@ -1,4 +1,4 @@
-# Logistech — Problema da mochila 0/1
+# Logistech 2 — Problema da mochila 0/1
 
 Uma transportadora tem um veículo com capacidade limitada e precisa escolher
 quais produtos levar. Cada produto tem um peso e um valor. O objetivo é
