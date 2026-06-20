@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logistech - Resultados do experimento</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; color: #2b2b2b; background: #e7e7e3; }
+    main { max-width: 1120px; margin: 0 auto; padding: 28px 20px 44px; }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    p { line-height: 1.5; }
+    .panel { background: #fff; border: 1px solid #c9c7c0; border-radius: 6px; padding: 18px; margin-top: 18px; }
+    .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+    .metric { border: 1px solid #d3d1ca; border-radius: 4px; padding: 12px; background: #f8f8f5; }
+    .metric strong { display: block; font-size: 24px; color: #14582c; margin-top: 4px; }
+    .chart img { width: 100%; height: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 8px 9px; border-bottom: 1px solid #e5e2da; text-align: right; }
+    th { background: #f2f1ed; }
+    th:first-child, td:first-child { text-align: left; }
+    a { color: #14582c; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Logistech - Problema da mochila 0/1</h1>
+    <p>Resultados estáticos gerados em 2026-06-19 22:15:48. Cada ponto do gráfico representa a média de 10 entradas distintas por tamanho de entrada. Cada algoritmo recebeu exatamente as mesmas entradas em cada tamanho.</p>
+    <p>Imagens: <a href="grafico-tempos.png">grafico-tempos.png</a>, <a href="resumo-resultados.png">resumo-resultados.png</a> e <a href="tabela-resultados.png">tabela-resultados.png</a>. Arquivos de dados: <a href="resultados.csv">resultados.csv</a> e <a href="resultados.json">resultados.json</a>.</p>
+
+    <section class="panel metrics">
+      <div class="metric">Entradas verificadas<strong>210</strong></div>
+      <div class="metric">Tamanhos testados<strong>21</strong></div>
+      <div class="metric">Exatos concordaram<strong>210/210</strong></div>
+      <div class="metric">Ótimo >= guloso<strong>210/210</strong></div>
+      <div class="metric">Ganho médio do ótimo<strong>5.0%</strong></div>
+      <div class="metric">Desvio padrão do ganho<strong>5.1%</strong></div>
+    </section>
+
+    <section class="panel chart">
+      <h2>Tempo médio por tamanho de entrada</h2>
+      <img src="grafico-tempos.png" alt="Gráfico de tempo médio por tamanho de entrada">
+    </section>
+
+    <section class="panel">
+      <h2>Tabela de resultados</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>n</th><th>Entradas</th><th>Capac. média</th><th>Ótimo médio</th><th>Guloso médio</th><th>Dif. média</th>
+            <th>F. bruta</th><th>Memo.</th><th>Iter.</th><th>Guloso</th>
+          </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>2</td>
+          <td>10</td>
+          <td>6.6</td>
+          <td>16.6</td>
+          <td>16.6</td>
+          <td>0</td>
+          <td>0.002 ms</td>
+          <td>0.004 ms</td>
+          <td>0.005 ms</td>
+          <td>0.003 ms</td>
+        </tr>
+
+        <tr>
+          <td>4</td>
+          <td>10</td>
+          <td>16.8</td>
+          <td>34.2</td>
+          <td>34.2</td>
+          <td>0</td>
+          <td>0.007 ms</td>
+          <td>0.010 ms</td>
+          <td>0.010 ms</td>
+          <td>0.003 ms</td>
+        </tr>
+
+        <tr>
+          <td>6</td>
+          <td>10</td>
+          <td>23.8</td>
+          <td>69.2</td>
+          <td>67.8</td>
+          <td>1.4</td>
+          <td>0.054 ms</td>
+          <td>0.031 ms</td>
+          <td>0.024 ms</td>
+          <td>0.006 ms</td>
+        </tr>
+
+        <tr>
+          <td>8</td>
+          <td>10</td>
+          <td>33.1</td>
+          <td>96</td>
+          <td>93.1</td>
+          <td>2.9</td>
+          <td>0.215 ms</td>
+          <td>0.064 ms</td>
+          <td>0.031 ms</td>
+          <td>0.005 ms</td>
+        </tr>
+
+        <tr>
+          <td>10</td>
+          <td>10</td>
+          <td>36.6</td>
+          <td>116.1</td>
+          <td>109.9</td>
+          <td>6.2</td>
+          <td>1.19 ms</td>
+          <td>0.134 ms</td>
+          <td>0.043 ms</td>
+          <td>0.008 ms</td>
+        </tr>
+
+        <tr>
+          <td>12</td>
+          <td>10</td>
+          <td>51.9</td>
+          <td>127.9</td>
+          <td>125.7</td>
+          <td>2.2</td>
+          <td>6.00 ms</td>
+          <td>0.285 ms</td>
+          <td>0.075 ms</td>
+          <td>0.014 ms</td>
+        </tr>
+
+        <tr>
+          <td>14</td>
+          <td>10</td>
+          <td>56.9</td>
+          <td>184.4</td>
+          <td>175.1</td>
+          <td>9.3</td>
+          <td>27.76 ms</td>
+          <td>0.347 ms</td>
+          <td>0.090 ms</td>
+          <td>0.014 ms</td>
+        </tr>
+
+        <tr>
+          <td>16</td>
+          <td>10</td>
+          <td>67.9</td>
+          <td>193.9</td>
+          <td>187.3</td>
+          <td>6.6</td>
+          <td>118.39 ms</td>
+          <td>0.514 ms</td>
+          <td>0.113 ms</td>
+          <td>0.012 ms</td>
+        </tr>
+
+        <tr>
+          <td>18</td>
+          <td>10</td>
+          <td>66.4</td>
+          <td>204.3</td>
+          <td>197.5</td>
+          <td>6.8</td>
+          <td>526.22 ms</td>
+          <td>0.588 ms</td>
+          <td>0.118 ms</td>
+          <td>0.011 ms</td>
+        </tr>
+
+        <tr>
+          <td>20</td>
+          <td>10</td>
+          <td>86.5</td>
+          <td>251.3</td>
+          <td>243.6</td>
+          <td>7.7</td>
+          <td>-</td>
+          <td>0.849 ms</td>
+          <td>0.162 ms</td>
+          <td>0.009 ms</td>
+        </tr>
+
+        <tr>
+          <td>22</td>
+          <td>10</td>
+          <td>91.8</td>
+          <td>281.7</td>
+          <td>267.9</td>
+          <td>13.8</td>
+          <td>-</td>
+          <td>1.17 ms</td>
+          <td>0.235 ms</td>
+          <td>0.016 ms</td>
+        </tr>
+
+        <tr>
+          <td>26</td>
+          <td>10</td>
+          <td>107.7</td>
+          <td>308</td>
+          <td>289.2</td>
+          <td>18.8</td>
+          <td>-</td>
+          <td>1.43 ms</td>
+          <td>0.278 ms</td>
+          <td>0.012 ms</td>
+        </tr>
+
+        <tr>
+          <td>32</td>
+          <td>10</td>
+          <td>125</td>
+          <td>396.1</td>
+          <td>370.5</td>
+          <td>25.6</td>
+          <td>-</td>
+          <td>2.87 ms</td>
+          <td>0.511 ms</td>
+          <td>0.019 ms</td>
+        </tr>
+
+        <tr>
+          <td>40</td>
+          <td>10</td>
+          <td>161.9</td>
+          <td>505.2</td>
+          <td>477.4</td>
+          <td>27.8</td>
+          <td>-</td>
+          <td>3.27 ms</td>
+          <td>0.625 ms</td>
+          <td>0.017 ms</td>
+        </tr>
+
+        <tr>
+          <td>55</td>
+          <td>10</td>
+          <td>229.5</td>
+          <td>645.6</td>
+          <td>623.9</td>
+          <td>21.7</td>
+          <td>-</td>
+          <td>7.17 ms</td>
+          <td>1.32 ms</td>
+          <td>0.023 ms</td>
+        </tr>
+
+        <tr>
+          <td>75</td>
+          <td>10</td>
+          <td>302.7</td>
+          <td>924.4</td>
+          <td>856.8</td>
+          <td>67.6</td>
+          <td>-</td>
+          <td>18.60 ms</td>
+          <td>2.88 ms</td>
+          <td>0.034 ms</td>
+        </tr>
+
+        <tr>
+          <td>100</td>
+          <td>10</td>
+          <td>403.8</td>
+          <td>1272.9</td>
+          <td>1179.2</td>
+          <td>93.7</td>
+          <td>-</td>
+          <td>35.92 ms</td>
+          <td>6.11 ms</td>
+          <td>0.050 ms</td>
+        </tr>
+
+        <tr>
+          <td>140</td>
+          <td>10</td>
+          <td>565.6</td>
+          <td>1737.3</td>
+          <td>1638.7</td>
+          <td>98.6</td>
+          <td>-</td>
+          <td>64.16 ms</td>
+          <td>10.98 ms</td>
+          <td>0.059 ms</td>
+        </tr>
+
+        <tr>
+          <td>190</td>
+          <td>10</td>
+          <td>761</td>
+          <td>2358.9</td>
+          <td>2202.6</td>
+          <td>156.3</td>
+          <td>-</td>
+          <td>124.25 ms</td>
+          <td>18.65 ms</td>
+          <td>0.065 ms</td>
+        </tr>
+
+        <tr>
+          <td>260</td>
+          <td>10</td>
+          <td>1023.8</td>
+          <td>3225</td>
+          <td>2977.4</td>
+          <td>247.6</td>
+          <td>-</td>
+          <td>261.35 ms</td>
+          <td>36.81 ms</td>
+          <td>0.101 ms</td>
+        </tr>
+
+        <tr>
+          <td>350</td>
+          <td>10</td>
+          <td>1409.3</td>
+          <td>4301.9</td>
+          <td>3989.3</td>
+          <td>312.6</td>
+          <td>-</td>
+          <td>517.19 ms</td>
+          <td>77.48 ms</td>
+          <td>0.138 ms</td>
+        </tr></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
